@@ -1,0 +1,9 @@
+// final-app/jsconfig.json
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/app/*"]
+    }
+  }
+}
